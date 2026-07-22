@@ -1,0 +1,1001 @@
+customer_id,touchpoints,order_value,converted
+1,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",319.4,1
+2,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",114.29,1
+3,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+4,[np.str_('Instagram')],244.38,1
+5,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",90.77,1
+6,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",436.97,1
+7,[np.str_('Instagram')],303.48,1
+8,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",104.92,1
+9,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",389.91,1
+10,"[np.str_('Organic Search'), np.str_('Instagram')]",429.03,1
+11,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",196.94,1
+12,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",386.29,1
+13,"[np.str_('Google Ads'), np.str_('Instagram')]",183.32,1
+14,[np.str_('Instagram')],182.07,1
+15,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",397.07,1
+16,"[np.str_('Google Ads'), np.str_('Organic Search')]",330.48,1
+17,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",302.56,1
+18,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",396.94,1
+19,[np.str_('Email Marketing')],64.14,1
+20,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",162.18,1
+21,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",319.49,1
+22,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+23,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+24,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",172.46,1
+25,[np.str_('Google Ads')],53.13,1
+26,[np.str_('Email Marketing')],0.0,0
+27,[np.str_('Instagram')],164.26,1
+28,"[np.str_('Google Ads'), np.str_('Organic Search')]",498.98,1
+29,"[np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+30,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",298.8,1
+31,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",215.5,1
+32,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+33,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",280.44,1
+34,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",426.97,1
+35,[np.str_('Email Marketing')],444.8,1
+36,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",288.34,1
+37,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",202.56,1
+38,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+39,[np.str_('Instagram')],0.0,0
+40,[np.str_('Facebook Ads')],268.53,1
+41,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",156.76,1
+42,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",92.15,1
+43,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",407.67,1
+44,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",176.35,1
+45,[np.str_('Instagram')],0.0,0
+46,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",298.74,1
+47,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+48,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+49,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+50,[np.str_('Organic Search')],298.77,1
+51,"[np.str_('Organic Search'), np.str_('Email Marketing')]",460.96,1
+52,[np.str_('Instagram')],0.0,0
+53,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",310.49,1
+54,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",178.94,1
+55,[np.str_('Instagram')],212.09,1
+56,[np.str_('Google Ads')],88.41,1
+57,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",282.34,1
+58,[np.str_('Organic Search')],162.89,1
+59,[np.str_('Instagram')],461.85,1
+60,[np.str_('Instagram')],282.51,1
+61,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",304.72,1
+62,[np.str_('Email Marketing')],0.0,0
+63,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",271.23,1
+64,[np.str_('Facebook Ads')],0.0,0
+65,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",275.47,1
+66,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",61.93,1
+67,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",339.48,1
+68,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+69,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",58.2,1
+70,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",356.73,1
+71,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+72,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",296.59,1
+73,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",399.39,1
+74,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",382.96,1
+75,[np.str_('Instagram')],183.94,1
+76,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",91.08,1
+77,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",251.8,1
+78,[np.str_('Organic Search')],0.0,0
+79,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",498.17,1
+80,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",485.89,1
+81,"[np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+82,"[np.str_('Organic Search'), np.str_('Email Marketing')]",115.97,1
+83,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+84,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+85,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",245.5,1
+86,"[np.str_('Facebook Ads'), np.str_('Instagram')]",103.47,1
+87,[np.str_('Email Marketing')],482.98,1
+88,[np.str_('Instagram')],0.0,0
+89,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+90,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",486.19,1
+91,[np.str_('Email Marketing')],498.12,1
+92,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",76.04,1
+93,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",341.08,1
+94,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",166.98,1
+95,[np.str_('Instagram')],321.25,1
+96,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",237.49,1
+97,[np.str_('Facebook Ads')],298.21,1
+98,[np.str_('Email Marketing')],0.0,0
+99,[np.str_('Google Ads')],78.58,1
+100,[np.str_('Facebook Ads')],361.27,1
+101,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+102,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+103,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",390.65,1
+104,"[np.str_('Facebook Ads'), np.str_('Instagram')]",424.12,1
+105,[np.str_('Organic Search')],406.32,1
+106,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",145.83,1
+107,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",336.49,1
+108,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+109,"[np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+110,"[np.str_('Instagram'), np.str_('Google Ads')]",329.36,1
+111,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",291.77,1
+112,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",443.44,1
+113,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",419.81,1
+114,"[np.str_('Instagram'), np.str_('Email Marketing')]",104.29,1
+115,"[np.str_('Email Marketing'), np.str_('Instagram')]",360.68,1
+116,[np.str_('Organic Search')],0.0,0
+117,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",386.72,1
+118,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",374.23,1
+119,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+120,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",289.68,1
+121,[np.str_('Instagram')],194.94,1
+122,"[np.str_('Google Ads'), np.str_('Instagram')]",317.12,1
+123,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+124,[np.str_('Organic Search')],0.0,0
+125,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+126,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+127,[np.str_('Facebook Ads')],0.0,0
+128,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+129,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",307.23,1
+130,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",369.93,1
+131,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",324.78,1
+132,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",317.25,1
+133,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",140.78,1
+134,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",392.1,1
+135,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",484.26,1
+136,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+137,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+138,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",349.34,1
+139,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",357.34,1
+140,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",247.44,1
+141,[np.str_('Organic Search')],0.0,0
+142,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",332.47,1
+143,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+144,[np.str_('Google Ads')],384.78,1
+145,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+146,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",292.94,1
+147,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",338.52,1
+148,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+149,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",112.6,1
+150,[np.str_('Organic Search')],60.36,1
+151,[np.str_('Organic Search')],0.0,0
+152,[np.str_('Email Marketing')],156.16,1
+153,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",283.48,1
+154,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",411.28,1
+155,[np.str_('Email Marketing')],463.94,1
+156,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",314.18,1
+157,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",124.48,1
+158,[np.str_('Google Ads')],334.52,1
+159,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",256.55,1
+160,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",317.92,1
+161,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",142.31,1
+162,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+163,"[np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+164,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",475.75,1
+165,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+166,"[np.str_('Google Ads'), np.str_('Instagram')]",149.89,1
+167,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",409.96,1
+168,[np.str_('Organic Search')],0.0,0
+169,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",142.24,1
+170,"[np.str_('Organic Search'), np.str_('Email Marketing')]",431.66,1
+171,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",459.78,1
+172,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",315.63,1
+173,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",246.26,1
+174,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+175,[np.str_('Email Marketing')],383.76,1
+176,[np.str_('Instagram')],239.77,1
+177,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+178,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",80.23,1
+179,"[np.str_('Organic Search'), np.str_('Google Ads')]",113.01,1
+180,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",272.42,1
+181,[np.str_('Email Marketing')],239.92,1
+182,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",396.94,1
+183,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",183.7,1
+184,"[np.str_('Instagram'), np.str_('Google Ads')]",64.03,1
+185,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",479.86,1
+186,[np.str_('Email Marketing')],0.0,0
+187,[np.str_('Email Marketing')],0.0,0
+188,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",52.36,1
+189,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+190,[np.str_('Facebook Ads')],0.0,0
+191,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+192,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",466.36,1
+193,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",363.84,1
+194,"[np.str_('Email Marketing'), np.str_('Google Ads')]",385.28,1
+195,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",66.65,1
+196,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",448.25,1
+197,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+198,[np.str_('Instagram')],0.0,0
+199,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",50.11,1
+200,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+201,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+202,"[np.str_('Organic Search'), np.str_('Google Ads')]",381.91,1
+203,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",183.34,1
+204,[np.str_('Instagram')],242.5,1
+205,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",403.86,1
+206,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",496.03,1
+207,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",423.79,1
+208,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+209,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+210,"[np.str_('Email Marketing'), np.str_('Google Ads')]",281.86,1
+211,[np.str_('Facebook Ads')],0.0,0
+212,[np.str_('Instagram')],0.0,0
+213,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+214,"[np.str_('Google Ads'), np.str_('Email Marketing')]",380.85,1
+215,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",86.47,1
+216,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+217,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",347.95,1
+218,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",408.84,1
+219,[np.str_('Google Ads')],426.66,1
+220,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+221,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",421.62,1
+222,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",50.5,1
+223,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",179.17,1
+224,[np.str_('Email Marketing')],335.3,1
+225,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+226,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+227,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",368.68,1
+228,"[np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+229,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",317.48,1
+230,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+231,"[np.str_('Facebook Ads'), np.str_('Instagram')]",498.71,1
+232,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",421.66,1
+233,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+234,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+235,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+236,"[np.str_('Google Ads'), np.str_('Email Marketing')]",371.72,1
+237,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+238,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",408.56,1
+239,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",266.69,1
+240,[np.str_('Instagram')],151.49,1
+241,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",254.85,1
+242,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",374.85,1
+243,[np.str_('Instagram')],67.83,1
+244,[np.str_('Instagram')],114.12,1
+245,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",54.4,1
+246,"[np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+247,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+248,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+249,[np.str_('Organic Search')],0.0,0
+250,"[np.str_('Instagram'), np.str_('Facebook Ads')]",416.67,1
+251,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",253.54,1
+252,[np.str_('Instagram')],376.17,1
+253,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+254,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",245.14,1
+255,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+256,[np.str_('Email Marketing')],356.1,1
+257,[np.str_('Instagram')],0.0,0
+258,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",277.18,1
+259,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",227.98,1
+260,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",496.46,1
+261,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+262,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",334.64,1
+263,"[np.str_('Instagram'), np.str_('Email Marketing')]",246.72,1
+264,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",123.59,1
+265,[np.str_('Organic Search')],54.06,1
+266,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+267,"[np.str_('Instagram'), np.str_('Facebook Ads')]",243.9,1
+268,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",211.66,1
+269,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+270,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",142.63,1
+271,"[np.str_('Organic Search'), np.str_('Email Marketing')]",471.47,1
+272,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",96.49,1
+273,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",484.3,1
+274,"[np.str_('Email Marketing'), np.str_('Instagram')]",311.05,1
+275,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",106.58,1
+276,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",486.46,1
+277,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+278,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+279,[np.str_('Organic Search')],463.41,1
+280,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+281,[np.str_('Instagram')],388.59,1
+282,[np.str_('Organic Search')],0.0,0
+283,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+284,[np.str_('Google Ads')],214.91,1
+285,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",318.42,1
+286,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",321.55,1
+287,"[np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+288,"[np.str_('Instagram'), np.str_('Google Ads')]",99.01,1
+289,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+290,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",420.08,1
+291,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",467.17,1
+292,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",124.85,1
+293,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",411.36,1
+294,"[np.str_('Facebook Ads'), np.str_('Instagram')]",172.68,1
+295,[np.str_('Facebook Ads')],131.65,1
+296,[np.str_('Email Marketing')],483.32,1
+297,[np.str_('Instagram')],100.54,1
+298,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",340.97,1
+299,[np.str_('Instagram')],165.04,1
+300,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+301,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+302,"[np.str_('Google Ads'), np.str_('Email Marketing')]",130.3,1
+303,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",165.6,1
+304,[np.str_('Email Marketing')],362.82,1
+305,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+306,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",173.37,1
+307,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",195.52,1
+308,[np.str_('Instagram')],0.0,0
+309,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",342.89,1
+310,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",73.55,1
+311,[np.str_('Facebook Ads')],200.11,1
+312,"[np.str_('Google Ads'), np.str_('Instagram')]",360.5,1
+313,"[np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+314,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+315,[np.str_('Instagram')],330.61,1
+316,[np.str_('Facebook Ads')],368.94,1
+317,[np.str_('Instagram')],0.0,0
+318,[np.str_('Organic Search')],0.0,0
+319,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+320,"[np.str_('Organic Search'), np.str_('Google Ads')]",292.88,1
+321,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",418.43,1
+322,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+323,"[np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+324,[np.str_('Google Ads')],229.4,1
+325,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",277.75,1
+326,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",277.76,1
+327,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",342.59,1
+328,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",145.29,1
+329,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",243.65,1
+330,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",95.47,1
+331,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",416.29,1
+332,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+333,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",266.74,1
+334,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",110.21,1
+335,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",290.89,1
+336,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads')]",139.49,1
+337,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",340.74,1
+338,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",159.57,1
+339,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+340,[np.str_('Instagram')],191.93,1
+341,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+342,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",223.86,1
+343,[np.str_('Organic Search')],447.11,1
+344,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",68.75,1
+345,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",97.42,1
+346,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",183.44,1
+347,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",235.46,1
+348,"[np.str_('Organic Search'), np.str_('Google Ads')]",396.15,1
+349,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+350,[np.str_('Organic Search')],453.12,1
+351,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+352,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",99.86,1
+353,[np.str_('Organic Search')],247.73,1
+354,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+355,"[np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+356,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+357,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+358,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",117.8,1
+359,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",325.37,1
+360,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",245.21,1
+361,"[np.str_('Google Ads'), np.str_('Instagram')]",496.31,1
+362,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+363,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",402.71,1
+364,"[np.str_('Facebook Ads'), np.str_('Instagram')]",385.58,1
+365,"[np.str_('Email Marketing'), np.str_('Google Ads')]",117.0,1
+366,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+367,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",50.85,1
+368,"[np.str_('Google Ads'), np.str_('Instagram')]",91.85,1
+369,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",96.86,1
+370,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+371,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",84.68,1
+372,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+373,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",380.98,1
+374,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+375,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",273.27,1
+376,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",314.5,1
+377,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",365.11,1
+378,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",473.31,1
+379,"[np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+380,"[np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+381,"[np.str_('Organic Search'), np.str_('Google Ads')]",394.48,1
+382,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",465.18,1
+383,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",167.77,1
+384,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+385,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",328.86,1
+386,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+387,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",471.57,1
+388,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",165.44,1
+389,"[np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+390,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",118.06,1
+391,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+392,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+393,[np.str_('Facebook Ads')],431.11,1
+394,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+395,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",78.02,1
+396,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",407.3,1
+397,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",390.54,1
+398,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",475.99,1
+399,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",79.34,1
+400,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",217.37,1
+401,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",484.01,1
+402,"[np.str_('Instagram'), np.str_('Google Ads')]",174.4,1
+403,[np.str_('Facebook Ads')],124.72,1
+404,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",492.58,1
+405,[np.str_('Google Ads')],248.15,1
+406,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+407,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+408,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",301.89,1
+409,[np.str_('Facebook Ads')],0.0,0
+410,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+411,[np.str_('Facebook Ads')],256.67,1
+412,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",159.95,1
+413,"[np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+414,"[np.str_('Organic Search'), np.str_('Email Marketing')]",329.42,1
+415,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",164.29,1
+416,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",51.72,1
+417,[np.str_('Instagram')],82.7,1
+418,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",187.39,1
+419,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+420,[np.str_('Google Ads')],0.0,0
+421,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",225.39,1
+422,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+423,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+424,[np.str_('Email Marketing')],0.0,0
+425,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",301.63,1
+426,[np.str_('Facebook Ads')],0.0,0
+427,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",70.76,1
+428,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",183.76,1
+429,[np.str_('Organic Search')],198.68,1
+430,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+431,"[np.str_('Google Ads'), np.str_('Email Marketing')]",163.54,1
+432,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",459.33,1
+433,[np.str_('Instagram')],282.85,1
+434,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+435,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",404.96,1
+436,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",269.45,1
+437,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",277.82,1
+438,[np.str_('Instagram')],0.0,0
+439,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",199.11,1
+440,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+441,[np.str_('Organic Search')],258.28,1
+442,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",228.66,1
+443,[np.str_('Google Ads')],445.94,1
+444,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",109.17,1
+445,[np.str_('Google Ads')],166.18,1
+446,[np.str_('Facebook Ads')],419.54,1
+447,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",321.71,1
+448,"[np.str_('Organic Search'), np.str_('Instagram')]",348.2,1
+449,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",86.08,1
+450,"[np.str_('Email Marketing'), np.str_('Instagram')]",449.62,1
+451,"[np.str_('Email Marketing'), np.str_('Organic Search')]",119.44,1
+452,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+453,"[np.str_('Email Marketing'), np.str_('Instagram')]",182.77,1
+454,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",301.39,1
+455,[np.str_('Instagram')],243.47,1
+456,[np.str_('Facebook Ads')],0.0,0
+457,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",243.94,1
+458,"[np.str_('Email Marketing'), np.str_('Organic Search')]",226.84,1
+459,"[np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+460,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",220.51,1
+461,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",431.21,1
+462,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",359.72,1
+463,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",222.89,1
+464,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",190.94,1
+465,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",216.68,1
+466,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",89.69,1
+467,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",491.05,1
+468,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",425.14,1
+469,"[np.str_('Organic Search'), np.str_('Instagram')]",129.73,1
+470,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",295.17,1
+471,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",270.0,1
+472,[np.str_('Facebook Ads')],0.0,0
+473,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",67.76,1
+474,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",319.6,1
+475,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+476,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+477,"[np.str_('Instagram'), np.str_('Facebook Ads')]",186.1,1
+478,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+479,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",491.33,1
+480,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",140.21,1
+481,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",184.3,1
+482,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+483,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",361.64,1
+484,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",379.87,1
+485,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",90.42,1
+486,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",383.21,1
+487,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+488,[np.str_('Facebook Ads')],359.33,1
+489,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+490,"[np.str_('Google Ads'), np.str_('Email Marketing')]",441.02,1
+491,[np.str_('Facebook Ads')],0.0,0
+492,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",181.63,1
+493,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",151.71,1
+494,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+495,[np.str_('Facebook Ads')],336.69,1
+496,"[np.str_('Instagram'), np.str_('Organic Search')]",180.49,1
+497,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",172.13,1
+498,"[np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+499,[np.str_('Instagram')],371.77,1
+500,[np.str_('Instagram')],0.0,0
+501,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",108.47,1
+502,"[np.str_('Instagram'), np.str_('Facebook Ads')]",474.34,1
+503,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",69.03,1
+504,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",112.6,1
+505,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+506,[np.str_('Google Ads')],339.87,1
+507,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",255.96,1
+508,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",133.71,1
+509,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+510,[np.str_('Google Ads')],66.17,1
+511,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",73.49,1
+512,[np.str_('Google Ads')],0.0,0
+513,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",359.62,1
+514,"[np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+515,[np.str_('Organic Search')],444.94,1
+516,"[np.str_('Organic Search'), np.str_('Google Ads')]",170.26,1
+517,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+518,[np.str_('Instagram')],57.9,1
+519,[np.str_('Email Marketing')],306.79,1
+520,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",431.18,1
+521,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",256.1,1
+522,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",160.97,1
+523,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+524,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",84.02,1
+525,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+526,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",415.01,1
+527,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",476.33,1
+528,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",360.5,1
+529,"[np.str_('Google Ads'), np.str_('Instagram')]",70.05,1
+530,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",355.83,1
+531,"[np.str_('Email Marketing'), np.str_('Instagram')]",69.75,1
+532,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+533,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",346.6,1
+534,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",285.14,1
+535,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",82.89,1
+536,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+537,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",390.79,1
+538,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",123.21,1
+539,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",402.99,1
+540,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",149.93,1
+541,"[np.str_('Email Marketing'), np.str_('Organic Search')]",63.13,1
+542,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+543,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",266.7,1
+544,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",477.92,1
+545,[np.str_('Instagram')],308.23,1
+546,[np.str_('Email Marketing')],463.21,1
+547,"[np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+548,"[np.str_('Instagram'), np.str_('Google Ads')]",311.73,1
+549,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",177.12,1
+550,"[np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+551,"[np.str_('Instagram'), np.str_('Google Ads')]",133.76,1
+552,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",445.77,1
+553,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",397.01,1
+554,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",70.43,1
+555,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",394.5,1
+556,[np.str_('Instagram')],375.41,1
+557,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+558,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",338.29,1
+559,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",418.11,1
+560,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+561,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",85.31,1
+562,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+563,"[np.str_('Google Ads'), np.str_('Email Marketing')]",108.47,1
+564,[np.str_('Google Ads')],0.0,0
+565,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+566,[np.str_('Email Marketing')],137.86,1
+567,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+568,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+569,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",427.55,1
+570,"[np.str_('Instagram'), np.str_('Organic Search')]",93.88,1
+571,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",485.17,1
+572,[np.str_('Facebook Ads')],0.0,0
+573,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search')]",439.38,1
+574,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",417.38,1
+575,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",332.6,1
+576,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",188.05,1
+577,[np.str_('Instagram')],232.04,1
+578,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",200.06,1
+579,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",475.0,1
+580,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",174.34,1
+581,[np.str_('Instagram')],0.0,0
+582,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",135.42,1
+583,[np.str_('Google Ads')],322.47,1
+584,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search')]",485.84,1
+585,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",183.78,1
+586,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",299.02,1
+587,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",352.43,1
+588,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",128.34,1
+589,[np.str_('Organic Search')],0.0,0
+590,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",72.72,1
+591,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+592,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",382.73,1
+593,[np.str_('Facebook Ads')],0.0,0
+594,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",417.76,1
+595,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",336.96,1
+596,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",418.27,1
+597,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+598,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",323.03,1
+599,"[np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+600,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+601,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",313.0,1
+602,[np.str_('Instagram')],436.92,1
+603,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+604,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",402.79,1
+605,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",315.6,1
+606,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",394.0,1
+607,"[np.str_('Email Marketing'), np.str_('Instagram')]",100.35,1
+608,[np.str_('Instagram')],0.0,0
+609,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",189.41,1
+610,"[np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+611,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",218.08,1
+612,[np.str_('Google Ads')],0.0,0
+613,[np.str_('Email Marketing')],205.15,1
+614,[np.str_('Google Ads')],0.0,0
+615,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",438.34,1
+616,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",87.6,1
+617,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",209.42,1
+618,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",189.95,1
+619,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+620,[np.str_('Facebook Ads')],365.97,1
+621,"[np.str_('Email Marketing'), np.str_('Organic Search')]",308.93,1
+622,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+623,[np.str_('Instagram')],0.0,0
+624,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",435.79,1
+625,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+626,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+627,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",289.21,1
+628,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",259.84,1
+629,[np.str_('Facebook Ads')],68.89,1
+630,[np.str_('Google Ads')],83.35,1
+631,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",69.28,1
+632,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+633,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",147.95,1
+634,[np.str_('Organic Search')],92.92,1
+635,[np.str_('Instagram')],296.61,1
+636,"[np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+637,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",225.84,1
+638,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",433.66,1
+639,"[np.str_('Organic Search'), np.str_('Instagram')]",370.75,1
+640,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+641,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",84.64,1
+642,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",481.32,1
+643,[np.str_('Facebook Ads')],151.27,1
+644,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+645,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+646,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",147.75,1
+647,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",300.8,1
+648,"[np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+649,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",309.52,1
+650,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+651,"[np.str_('Google Ads'), np.str_('Email Marketing')]",307.02,1
+652,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads')]",432.13,1
+653,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+654,[np.str_('Google Ads')],280.24,1
+655,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",225.77,1
+656,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",112.3,1
+657,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",328.34,1
+658,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",437.47,1
+659,[np.str_('Google Ads')],353.65,1
+660,"[np.str_('Google Ads'), np.str_('Organic Search')]",360.9,1
+661,[np.str_('Email Marketing')],336.17,1
+662,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",476.93,1
+663,"[np.str_('Google Ads'), np.str_('Organic Search')]",254.11,1
+664,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",446.73,1
+665,[np.str_('Facebook Ads')],383.25,1
+666,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+667,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",318.55,1
+668,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",448.06,1
+669,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+670,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+671,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",405.23,1
+672,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",474.07,1
+673,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",124.71,1
+674,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+675,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",78.15,1
+676,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",494.03,1
+677,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",120.19,1
+678,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",87.02,1
+679,"[np.str_('Email Marketing'), np.str_('Organic Search')]",238.37,1
+680,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",496.3,1
+681,"[np.str_('Instagram'), np.str_('Google Ads')]",217.16,1
+682,"[np.str_('Google Ads'), np.str_('Instagram')]",301.81,1
+683,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",197.7,1
+684,[np.str_('Google Ads')],128.97,1
+685,[np.str_('Instagram')],0.0,0
+686,[np.str_('Facebook Ads')],0.0,0
+687,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+688,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",408.98,1
+689,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram')]",307.95,1
+690,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+691,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",406.67,1
+692,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",208.05,1
+693,"[np.str_('Organic Search'), np.str_('Email Marketing')]",181.16,1
+694,"[np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+695,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+696,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",393.3,1
+697,[np.str_('Google Ads')],0.0,0
+698,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+699,[np.str_('Facebook Ads')],146.98,1
+700,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",323.74,1
+701,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram')]",74.99,1
+702,[np.str_('Instagram')],0.0,0
+703,"[np.str_('Email Marketing'), np.str_('Google Ads')]",89.4,1
+704,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",482.67,1
+705,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",355.32,1
+706,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",460.82,1
+707,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing')]",206.1,1
+708,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",85.52,1
+709,[np.str_('Email Marketing')],0.0,0
+710,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+711,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",161.0,1
+712,"[np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+713,"[np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+714,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+715,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",133.08,1
+716,[np.str_('Instagram')],380.72,1
+717,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",380.25,1
+718,[np.str_('Instagram')],70.36,1
+719,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",442.86,1
+720,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+721,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",258.79,1
+722,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+723,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+724,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+725,"[np.str_('Organic Search'), np.str_('Google Ads')]",244.06,1
+726,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+727,[np.str_('Email Marketing')],0.0,0
+728,[np.str_('Organic Search')],73.3,1
+729,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+730,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search')]",174.09,1
+731,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",239.34,1
+732,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",344.37,1
+733,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",80.8,1
+734,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",341.71,1
+735,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",218.06,1
+736,[np.str_('Organic Search')],354.12,1
+737,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",238.63,1
+738,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+739,[np.str_('Facebook Ads')],259.08,1
+740,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",388.58,1
+741,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+742,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+743,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+744,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+745,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+746,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",328.7,1
+747,"[np.str_('Email Marketing'), np.str_('Google Ads')]",359.62,1
+748,[np.str_('Email Marketing')],449.2,1
+749,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",304.44,1
+750,"[np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+751,[np.str_('Facebook Ads')],155.22,1
+752,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+753,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",146.16,1
+754,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",312.46,1
+755,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",363.97,1
+756,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search')]",369.25,1
+757,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",412.54,1
+758,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",92.91,1
+759,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+760,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",377.39,1
+761,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+762,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",205.95,1
+763,"[np.str_('Instagram'), np.str_('Facebook Ads')]",0.0,0
+764,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",453.06,1
+765,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+766,[np.str_('Instagram')],0.0,0
+767,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+768,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+769,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",260.46,1
+770,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search')]",349.41,1
+771,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+772,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+773,[np.str_('Instagram')],0.0,0
+774,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+775,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",317.41,1
+776,"[np.str_('Facebook Ads'), np.str_('Instagram')]",0.0,0
+777,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",195.72,1
+778,"[np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+779,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+780,[np.str_('Instagram')],86.72,1
+781,"[np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads')]",296.67,1
+782,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+783,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",275.13,1
+784,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",462.77,1
+785,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+786,[np.str_('Email Marketing')],183.12,1
+787,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",107.5,1
+788,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",107.32,1
+789,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",274.54,1
+790,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",103.2,1
+791,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",55.8,1
+792,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",281.51,1
+793,[np.str_('Instagram')],151.58,1
+794,[np.str_('Facebook Ads')],0.0,0
+795,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",498.01,1
+796,[np.str_('Organic Search')],231.22,1
+797,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",107.75,1
+798,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",442.79,1
+799,"[np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",61.56,1
+800,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",138.31,1
+801,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",184.13,1
+802,[np.str_('Facebook Ads')],97.47,1
+803,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram')]",68.71,1
+804,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads')]",414.47,1
+805,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads')]",365.78,1
+806,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+807,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",199.11,1
+808,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+809,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+810,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",77.5,1
+811,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+812,"[np.str_('Email Marketing'), np.str_('Google Ads')]",255.85,1
+813,[np.str_('Email Marketing')],479.55,1
+814,"[np.str_('Email Marketing'), np.str_('Google Ads')]",230.66,1
+815,[np.str_('Organic Search')],380.46,1
+816,"[np.str_('Organic Search'), np.str_('Google Ads')]",213.64,1
+817,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",85.68,1
+818,[np.str_('Instagram')],0.0,0
+819,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",193.61,1
+820,[np.str_('Facebook Ads')],264.58,1
+821,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",473.4,1
+822,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",227.36,1
+823,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",471.17,1
+824,[np.str_('Email Marketing')],0.0,0
+825,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",305.1,1
+826,"[np.str_('Organic Search'), np.str_('Google Ads')]",74.55,1
+827,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+828,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",169.01,1
+829,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",402.98,1
+830,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram')]",265.25,1
+831,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",426.76,1
+832,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",133.01,1
+833,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+834,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",61.61,1
+835,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",166.15,1
+836,"[np.str_('Email Marketing'), np.str_('Instagram')]",253.04,1
+837,[np.str_('Email Marketing')],0.0,0
+838,[np.str_('Google Ads')],0.0,0
+839,[np.str_('Email Marketing')],299.63,1
+840,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",234.85,1
+841,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+842,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+843,"[np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+844,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",0.0,0
+845,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",378.61,1
+846,[np.str_('Facebook Ads')],0.0,0
+847,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+848,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",112.99,1
+849,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+850,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+851,[np.str_('Instagram')],0.0,0
+852,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",159.71,1
+853,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads')]",384.02,1
+854,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+855,[np.str_('Email Marketing')],248.24,1
+856,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",179.68,1
+857,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",60.78,1
+858,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+859,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",453.46,1
+860,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",314.64,1
+861,"[np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+862,[np.str_('Email Marketing')],0.0,0
+863,"[np.str_('Organic Search'), np.str_('Instagram')]",314.6,1
+864,[np.str_('Facebook Ads')],0.0,0
+865,"[np.str_('Google Ads'), np.str_('Instagram')]",322.18,1
+866,[np.str_('Email Marketing')],169.7,1
+867,[np.str_('Google Ads')],304.07,1
+868,"[np.str_('Instagram'), np.str_('Email Marketing')]",374.07,1
+869,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search')]",149.29,1
+870,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+871,[np.str_('Facebook Ads')],234.81,1
+872,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",448.83,1
+873,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+874,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",215.13,1
+875,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads')]",229.23,1
+876,[np.str_('Organic Search')],0.0,0
+877,[np.str_('Facebook Ads')],202.66,1
+878,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",0.0,0
+879,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+880,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Facebook Ads')]",340.58,1
+881,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram')]",437.64,1
+882,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+883,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",383.89,1
+884,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",0.0,0
+885,[np.str_('Organic Search')],222.53,1
+886,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing')]",230.81,1
+887,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Organic Search')]",0.0,0
+888,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",363.66,1
+889,[np.str_('Facebook Ads')],0.0,0
+890,"[np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Instagram')]",362.83,1
+891,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",0.0,0
+892,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",210.74,1
+893,"[np.str_('Email Marketing'), np.str_('Facebook Ads')]",64.97,1
+894,[np.str_('Organic Search')],0.0,0
+895,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+896,"[np.str_('Organic Search'), np.str_('Instagram')]",256.11,1
+897,"[np.str_('Organic Search'), np.str_('Google Ads')]",385.86,1
+898,[np.str_('Google Ads')],306.84,1
+899,"[np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+900,"[np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+901,[np.str_('Instagram')],0.0,0
+902,[np.str_('Organic Search')],0.0,0
+903,"[np.str_('Email Marketing'), np.str_('Instagram')]",86.52,1
+904,[np.str_('Google Ads')],0.0,0
+905,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",494.98,1
+906,"[np.str_('Instagram'), np.str_('Email Marketing')]",435.89,1
+907,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+908,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+909,[np.str_('Email Marketing')],181.11,1
+910,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",381.83,1
+911,[np.str_('Email Marketing')],191.58,1
+912,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",392.4,1
+913,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",479.95,1
+914,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Email Marketing')]",55.95,1
+915,[np.str_('Organic Search')],0.0,0
+916,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",219.67,1
+917,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+918,[np.str_('Instagram')],296.17,1
+919,"[np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+920,"[np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+921,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",393.58,1
+922,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads')]",136.41,1
+923,[np.str_('Google Ads')],421.67,1
+924,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",0.0,0
+925,"[np.str_('Facebook Ads'), np.str_('Instagram')]",298.37,1
+926,[np.str_('Organic Search')],184.95,1
+927,[np.str_('Organic Search')],0.0,0
+928,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",204.32,1
+929,"[np.str_('Email Marketing'), np.str_('Organic Search')]",324.42,1
+930,[np.str_('Facebook Ads')],294.79,1
+931,[np.str_('Instagram')],105.46,1
+932,[np.str_('Email Marketing')],0.0,0
+933,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search')]",299.3,1
+934,"[np.str_('Organic Search'), np.str_('Instagram')]",197.53,1
+935,[np.str_('Email Marketing')],382.07,1
+936,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",274.64,1
+937,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",361.14,1
+938,[np.str_('Organic Search')],0.0,0
+939,[np.str_('Instagram')],203.83,1
+940,"[np.str_('Organic Search'), np.str_('Google Ads')]",0.0,0
+941,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads')]",78.13,1
+942,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Email Marketing')]",148.61,1
+943,[np.str_('Instagram')],0.0,0
+944,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Google Ads')]",412.52,1
+945,"[np.str_('Instagram'), np.str_('Google Ads')]",163.48,1
+946,"[np.str_('Facebook Ads'), np.str_('Instagram')]",489.78,1
+947,[np.str_('Facebook Ads')],0.0,0
+948,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",471.53,1
+949,"[np.str_('Facebook Ads'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing')]",428.95,1
+950,"[np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",434.55,1
+951,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Facebook Ads')]",210.24,1
+952,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Instagram')]",290.91,1
+953,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads')]",194.93,1
+954,"[np.str_('Facebook Ads'), np.str_('Google Ads')]",169.29,1
+955,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",0.0,0
+956,"[np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Instagram')]",0.0,0
+957,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",105.85,1
+958,"[np.str_('Email Marketing'), np.str_('Instagram')]",269.25,1
+959,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Google Ads')]",0.0,0
+960,"[np.str_('Instagram'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Organic Search'), np.str_('Email Marketing')]",246.31,1
+961,"[np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+962,[np.str_('Organic Search')],66.52,1
+963,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Instagram')]",72.35,1
+964,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads')]",130.82,1
+965,[np.str_('Organic Search')],426.86,1
+966,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads')]",0.0,0
+967,[np.str_('Email Marketing')],0.0,0
+968,"[np.str_('Email Marketing'), np.str_('Instagram'), np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Facebook Ads')]",95.25,1
+969,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Organic Search')]",306.91,1
+970,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Google Ads'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",0.0,0
+971,"[np.str_('Organic Search'), np.str_('Instagram')]",178.07,1
+972,"[np.str_('Organic Search'), np.str_('Email Marketing')]",0.0,0
+973,[np.str_('Instagram')],100.98,1
+974,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",192.82,1
+975,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+976,"[np.str_('Email Marketing'), np.str_('Instagram')]",85.87,1
+977,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+978,"[np.str_('Email Marketing'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Organic Search')]",373.66,1
+979,"[np.str_('Organic Search'), np.str_('Facebook Ads')]",392.18,1
+980,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",151.61,1
+981,"[np.str_('Google Ads'), np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Organic Search')]",0.0,0
+982,"[np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Email Marketing'), np.str_('Instagram')]",0.0,0
+983,"[np.str_('Instagram'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Google Ads')]",185.81,1
+984,[np.str_('Organic Search')],0.0,0
+985,"[np.str_('Instagram'), np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search'), np.str_('Google Ads')]",250.37,1
+986,"[np.str_('Facebook Ads'), np.str_('Organic Search')]",332.83,1
+987,[np.str_('Facebook Ads')],64.6,1
+988,"[np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads'), np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+989,"[np.str_('Organic Search'), np.str_('Google Ads')]",157.56,1
+990,[np.str_('Instagram')],476.46,1
+991,"[np.str_('Email Marketing'), np.str_('Instagram')]",110.01,1
+992,"[np.str_('Instagram'), np.str_('Organic Search'), np.str_('Facebook Ads'), np.str_('Email Marketing')]",263.44,1
+993,"[np.str_('Google Ads'), np.str_('Organic Search')]",439.51,1
+994,"[np.str_('Instagram'), np.str_('Organic Search')]",0.0,0
+995,[np.str_('Facebook Ads')],470.29,1
+996,"[np.str_('Facebook Ads'), np.str_('Email Marketing'), np.str_('Organic Search')]",260.1,1
+997,[np.str_('Facebook Ads')],472.49,1
+998,"[np.str_('Organic Search'), np.str_('Email Marketing'), np.str_('Facebook Ads'), np.str_('Google Ads')]",0.0,0
+999,"[np.str_('Google Ads'), np.str_('Organic Search'), np.str_('Instagram'), np.str_('Email Marketing')]",0.0,0
+1000,"[np.str_('Google Ads'), np.str_('Facebook Ads')]",487.33,1
